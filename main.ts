@@ -6,8 +6,8 @@ function Boot_OR_Recover () {
 usernames = ["root"]
     currentUsername = usernames[currentUser]
     bootMenu = miniMenu.createMenu(
-    miniMenu.createMenuItem("Boot Regular", assets.image`Leftarrow`),
-    miniMenu.createMenuItem("Recover Data", assets.image`Warn-White`)
+    miniMenu.createMenuItem("Boot Regular",assets.image`Leftarrow`),
+    miniMenu.createMenuItem("Recover Data",assets.image`Warn`)
     )
     miniMenu.setTitle(bootMenu, "Choose a boot option")
     miniMenu.setDimensions(bootMenu, scene.screenWidth(), scene.screenHeight())
